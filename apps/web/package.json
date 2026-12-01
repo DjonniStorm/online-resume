@@ -23,7 +23,7 @@
     "nuqs": "^2.10.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "react-router": "^8.4.0",
+    "react-router": "^8.5.1",
     "ts-pattern": "^5.9.2",
     "zod": "^4.6.6"
   },
